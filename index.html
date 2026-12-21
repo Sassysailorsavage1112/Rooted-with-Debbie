@@ -3,25 +3,30 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rooted in Health | Grow From the Root</title>
+<meta name="theme-color" content="#183d35">
+<title>Rooted in Health | Nourish • Balance • Thrive</title>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="styles.css">
 <script src="script.js" defer></script>
 </head>
-<body>
 
-<header>
-<a class="logo" href="#home">🌳 ROOTED <span>in HEALTH</span></a>
-<button class="menu-toggle" aria-label="Toggle menu">☰</button>
+<body>
+<header class="site-header">
+<a class="logo" href="#home">🌳 Rooted <span>in Health</span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
 <nav id="nav">
-<a href="#tree">Tree of Life</a>
+<a href="#tree-section">Tree of Life</a>
 <a href="#products">Products</a>
 <a href="#learn">Education</a>
 <a href="#story">Debbie's Story</a>
-<a href="#testimonials">Testimonials</a>
-<a href="#faith">Faith</a>
-<a href="#contact">Contact</a>
+<a href="#book">Book Club</a>
+<a href="#healing">Healing</a>
+<a href="#community">Community</a>
 </nav>
 </header>
 
@@ -31,134 +36,144 @@
 <p class="eyebrow">HEALTH • FAITH • FREEDOM • HEALING</p>
 <h1>Get to the root<br>of <span>feeling great.</span></h1>
 <p>Grow in knowledge. Get grounded in truth. Find encouragement for your wellness journey.</p>
-<a href="#tree" class="button">Discover the Tree of Life ↓</a>
+<a href="#tree-section" class="button">Explore the Tree of Life ↓</a>
 </div>
 </section>
 
-<!-- INTERACTIVE TREE OF LIFE -->
-<section class="section tree-section" id="tree">
+<!-- INTERACTIVE TREE -->
+<section class="section tree-section" id="tree-section">
 <p class="eyebrow">A JOURNEY FROM THE ROOTS UP</p>
 <h2>Every tree begins with <span>a seed.</span></h2>
-<p class="intro">Watch the Tree of Life grow. Explore the roots, branches, leaves and fruit of wellness.</p>
+<p class="intro">Choose a stage of the journey. Watch it illuminate and discover where your next step can take you.</p>
 
-<div class="growth-buttons">
-<button data-stage="0">Seed</button>
-<button data-stage="1">Sprout 🌱</button>
-<button data-stage="2">Sapling</button>
-<button data-stage="3">Young Tree</button>
-<button data-stage="4">Full Growth 🌳</button>
+<div class="tree-stage-grid" aria-label="Choose a Tree of Life stage">
+<button class="stage-card active" data-stage="0" aria-pressed="true">
+<span class="stage-art"><img src="assets/tree-seed.png.jpeg" alt=""></span>
+<span class="stage-number">01</span>
+<strong>The Seed</strong>
+<small>Discover the products</small>
+</button>
+
+<button class="stage-card" data-stage="1" aria-pressed="false">
+<span class="stage-art"><img src="assets/tree-sprout.png.jpeg" alt=""></span>
+<span class="stage-number">02</span>
+<strong>The Sprout</strong>
+<small>Nourish your potential</small>
+</button>
+
+<button class="stage-card" data-stage="2" aria-pressed="false">
+<span class="stage-art"><img src="assets/tree-sapling.png.jpeg" alt=""></span>
+<span class="stage-number">03</span>
+<strong>The Sapling</strong>
+<small>Grow through knowledge</small>
+</button>
+
+<button class="stage-card" data-stage="3" aria-pressed="false">
+<span class="stage-art"><img src="assets/tree-young.png.jpeg" alt=""></span>
+<span class="stage-number">04</span>
+<strong>The Young Tree</strong>
+<small>Explore healing</small>
+</button>
+
+<button class="stage-card" data-stage="4" aria-pressed="false">
+<span class="stage-art"><img src="assets/tree-life.png.jpeg" alt=""></span>
+<span class="stage-number">05</span>
+<strong>The Tree of Life</strong>
+<small>Share your journey</small>
+</button>
 </div>
 
-<p id="stage-caption">A small seed holds the possibility of new growth.</p>
-
-<div class="tree-container">
-<svg id="tree" viewBox="0 0 600 550" role="img" aria-label="Tree of Life growing from seed to mature tree">
-<ellipse cx="300" cy="430" rx="220" ry="20" fill="#8ca77a" opacity=".35"/>
-
-<!-- ROOTS -->
-<g class="roots">
-<path d="M300 420 Q210 460 80 510"/>
-<path d="M300 420 Q390 460 520 510"/>
-<path d="M300 420 Q250 480 220 535"/>
-<path d="M300 420 Q350 480 390 535"/>
-<path d="M300 420 Q300 480 300 545"/>
-<path d="M300 420 Q180 430 65 460"/>
-<path d="M300 420 Q420 430 535 460"/>
-</g>
-
-<!-- TRUNK AND BRANCHES -->
-<g class="trunk">
-<path d="M300 430 Q285 320 300 160"/>
-<path d="M300 280 Q220 230 145 170"/>
-<path d="M300 270 Q380 220 455 160"/>
-<path d="M300 350 Q210 320 120 280"/>
-<path d="M300 340 Q390 310 490 265"/>
-<path d="M300 200 Q260 150 250 100"/>
-<path d="M300 200 Q340 150 355 100"/>
-</g>
-
-<!-- CANOPY -->
-<g class="canopy">
-<ellipse cx="145" cy="170" rx="85" ry="55"/>
-<ellipse cx="240" cy="120" rx="95" ry="65"/>
-<ellipse cx="370" cy="115" rx="100" ry="65"/>
-<ellipse cx="455" cy="175" rx="85" ry="55"/>
-<ellipse cx="120" cy="275" rx="65" ry="45"/>
-<ellipse cx="490" cy="265" rx="65" ry="45"/>
-<ellipse cx="300" cy="220" rx="130" ry="75"/>
-</g>
-
-<!-- APPLES -->
-<g class="apples">
-<a href="#faith" aria-label="Hope">
-<circle cx="190" cy="220" r="19"/>
-<text x="190" y="226">♥</text>
-</a>
-<a href="#daily-guide" aria-label="Strength">
-<circle cx="400" cy="200" r="19"/>
-<text x="400" y="206">♥</text>
-</a>
-<a href="#testimonials" aria-label="Freedom">
-<circle cx="300" cy="110" r="19"/>
-<text x="300" y="116">♥</text>
-</a>
-</g>
-
-<!-- SEED -->
-<g class="seed">
-<ellipse cx="300" cy="420" rx="13" ry="19"/>
-</g>
-
-<!-- SPROUT -->
-<g class="sprout">
-<path d="M300 420 Q295 390 300 360"/>
-<path d="M300 385 Q265 370 260 345"/>
-<path d="M300 385 Q335 370 340 345"/>
-<ellipse cx="260" cy="345" rx="12" ry="23" transform="rotate(-35 260 345)"/>
-<ellipse cx="340" cy="345" rx="12" ry="23" transform="rotate(35 340 345)"/>
-</g>
-</svg>
+<div class="stage-detail" id="stage-detail" aria-live="polite">
+<div>
+<p class="eyebrow" id="stage-eyebrow">YOUR JOURNEY BEGINS</p>
+<h3 id="stage-title">The Seed</h3>
+<p id="stage-description">Discover the BALANCE and UNIMATE products and learn about their ingredients.</p>
+</div>
+<a class="button" id="stage-action" href="#products">Explore products →</a>
 </div>
 
-<div class="tree-links">
-<div class="root-links">
-<h3>🌱 THE ROOTS — UNDERLYING HEALTH FACTORS</h3>
-<a href="#learn">Blood sugar and insulin resistance</a>
-<a href="#learn">Blood pressure and heart health</a>
-<a href="#learn">Liver and kidney health</a>
-<a href="#learn">Sleep, stress and inflammation</a>
-</div>
+<p class="disclaimer">The tree is a metaphor for personal growth. Product information is educational and does not replace medical advice.</p>
+</section>
 
-<div class="branch-links">
-<h3>🌿 THE BRANCHES — GROWING STRONG</h3>
-<a href="#products">BALANCE and UNIMATE</a>
-<a href="#testimonials">Personal testimonials</a>
-<a href="#faith">Faith and encouragement</a>
-<a href="#community">Community and connection</a>
-</div>
+<!-- PRODUCTS -->
+<section class="section products" id="products">
+<p class="eyebrow">THE DAILY WELLNESS COLLECTION</p>
+<h2>Meet <span>BALANCE & UNIMATE.</span></h2>
 
-<div class="fruit-links">
-<h3>🍎 THE FRUIT — POSITIVE GROWTH</h3>
-<a href="#daily-guide">Nourishment</a>
-<a href="#daily-guide">Movement and rest</a>
-<a href="#faith">Hope and resilience</a>
-<a href="#story">Purpose and freedom</a>
+<div class="product-grid">
+<article class="product-card">
+<img src="assets/balance-benefits.jpeg" alt="BALANCE product information">
+<h3>BALANCE</h3>
+<p>A soluble-fiber drink mix. Learn about its ingredients and follow the product label for directions.</p>
+<a href="#contact" class="button">Ask Debbie about BALANCE</a>
+</article>
+
+<article class="product-card">
+<img src="assets/unimate-tea-benefits.jpeg" alt="UNIMATE product information">
+<h3>UNIMATE</h3>
+<p>A yerba mate drink mix. Check the product label for caffeine content and ingredients.</p>
+<a href="#contact" class="button">Ask Debbie about UNIMATE</a>
+</article>
 </div>
+<div class="claims">
+<h3>Product information</h3>
+<p>Review official labels and documentation before making product or health claims. Products are not a substitute for prescribed treatment.</p>
 </div>
-<p class="disclaimer">The roots are a visual metaphor for health factors to understand, not a diagnosis. Products do not replace medical care.</p>
+</section>
+
+<!-- AI MEAL PLANNER -->
+<section class="section meal-planner" id="meal-planner">
+<p class="eyebrow">THE SPROUT • PERSONALIZED NOURISHMENT</p>
+<h2>Let's create a <span>meal plan.</span></h2>
+<p class="intro">Tell us about your food preferences and we'll help you get started with meal ideas.</p>
+
+<div class="planner-card">
+<form id="meal-form">
+<label for="diet">Dietary preferences</label>
+<select id="diet">
+<option value="balanced">Balanced / no specific diet</option>
+<option value="vegetarian">Vegetarian</option>
+<option value="vegan">Vegan</option>
+<option value="gluten-free">Gluten-free</option>
+<option value="dairy-free">Dairy-free</option>
+<option value="low-carb">Lower carbohydrate</option>
+</select>
+
+<label for="allergies">Allergies or foods to avoid</label>
+<input id="allergies" type="text" placeholder="Example: peanuts, shellfish">
+
+<label for="foods">Foods you enjoy</label>
+<input id="foods" type="text" placeholder="Example: chicken, berries, rice">
+
+<label for="goal">What would you like help with?</label>
+<select id="goal">
+<option value="easy balanced meals">Easy balanced meals</option>
+<option value="budget-friendly meals">Budget-friendly meals</option>
+<option value="quick recipes">Quick recipes</option>
+<option value="more plant-based meals">More plant-based meals</option>
+</select>
+
+<button class="button" type="submit">Create my meal ideas →</button>
+</form>
+
+<div id="meal-results" class="result-panel" aria-live="polite">
+Your meal ideas will appear here.
+</div>
+<p class="disclaimer">This is an introductory meal-planning demo, not a medical nutrition service. A connected AI service and secure backend are needed for a full conversational assistant. For medical dietary needs, consult a qualified clinician or registered dietitian.</p>
+</div>
 </section>
 
 <!-- EDUCATION -->
 <section class="section education" id="learn">
 <p class="eyebrow">KNOWLEDGE IS POWER</p>
 <h2>What is <span>insulin resistance?</span></h2>
+
 <div class="education-grid">
 <div>
 <h3>Understand what's happening inside your body.</h3>
 <p>Insulin is a hormone that helps glucose move from your bloodstream into your cells.</p>
 <p>With insulin resistance, cells respond less effectively to insulin. The body may need to produce more insulin to help maintain blood glucose levels.</p>
 <p>Metabolic health is influenced by many factors, including nutrition, physical activity, sleep, genetics and other health conditions.</p>
-<h3>Learn about the roots. Build sustainable habits.</h3>
 </div>
 <div class="education-card">
 <h3>Questions to ask your healthcare provider</h3>
@@ -172,33 +187,6 @@
 </div>
 </section>
 
-<!-- PRODUCTS -->
-<section class="section products" id="products">
-<p class="eyebrow">THE DAILY WELLNESS COLLECTION</p>
-<h2>Meet <span>BALANCE & UNIMATE.</span></h2>
-
-<div class="product-grid">
-<article class="product-card">
-<img src="assets/balance-benefits.jpeg" alt="BALANCE product information">
-<h3>BALANCE</h3>
-<p>A soluble-fiber drink mix. Fiber can support digestive health and may help moderate carbohydrate absorption.</p>
-<a href="#contact" class="button">Ask Debbie about BALANCE</a>
-</article>
-
-<article class="product-card">
-<img src="assets/z.jpeg" alt="UNIMATE tea product information">
-<h3>UNIMATE</h3>
-<p>A yerba mate drink mix. Check the product label for caffeine and other ingredients before use.</p>
-<a href="#contact" class="button">Ask Debbie about UNIMATE</a>
-</article>
-</div>
-
-<div class="claims">
-<h3>Product quality and information</h3>
-<p>Explore official documentation for product patents, guarantees, Health Canada licensing, PDR references, NSF certification and HSA/FSA eligibility.</p>
-</div>
-</section>
-
 <!-- DEBBIE'S STORY -->
 <section class="section story" id="story">
 <div>
@@ -208,7 +196,60 @@
 <p>As a survivor of human trafficking, she hopes to create a community built on dignity, choice, education, healing and hope.</p>
 <p>Her story is about more than what she survived. It's about the life she is building and the people she hopes to encourage.</p>
 </div>
-<img src="assets/debbie-rooted-in-health.webp.jpeg" alt="Debbie's Rooted in Health artwork">
+<img src="assets/debbie-rooted-in-health.webp" alt="Debbie's Rooted in Health artwork">
+</section>
+
+<!-- BOOK CLUB -->
+<section class="section book" id="book">
+<p class="eyebrow">THE SAPLING • READ • REFLECT • DISCUSS</p>
+<h2>Debbie's <span>Book Club.</span></h2>
+<p class="intro">A growing reading list for personal development, wellness, faith and resilience.</p>
+
+<div class="book-grid">
+<article>
+<span>📖</span>
+<h3>Personal Growth</h3>
+<p>Books about purpose, habits, courage and building a meaningful life.</p>
+</article>
+<article>
+<span>🌿</span>
+<h3>Wellness & Learning</h3>
+<p>Reading about nutrition, health literacy and the mind-body connection.</p>
+</article>
+<article>
+<span>💜</span>
+<h3>Faith & Resilience</h3>
+<p>Stories and reflections about hope, faith and perseverance.</p>
+</article>
+</div>
+<p class="disclaimer">Book recommendations and discussion prompts can be added here. Confirm authors, editions and permissions before reproducing excerpts.</p>
+</section>
+
+<!-- HEALING RESOURCES -->
+<section class="section healing" id="healing">
+<p class="eyebrow">THE YOUNG TREE • HEAL & THRIVE</p>
+<h2>Healing is a <span>journey.</span></h2>
+<p class="intro">Explore supportive information about emotional well-being, the nervous system, trauma and the relationship between mind and body.</p>
+
+<div class="healing-grid">
+<article>
+<h3>Trauma & the nervous system</h3>
+<p>Learn how the body can respond to stress and reminders of difficult experiences.</p>
+</article>
+<article>
+<h3>Mind-body connection</h3>
+<p>Explore how emotions, stress, sleep and physical well-being can influence one another.</p>
+</article>
+<article>
+<h3>Faith, meaning & the soul</h3>
+<p>Reflect on spirituality, personal meaning, hope and practices that bring comfort.</p>
+</article>
+<article>
+<h3>Finding support</h3>
+<p>Consider support from licensed mental health professionals and trauma-informed services.</p>
+</article>
+</div>
+<p class="disclaimer">Spiritual beliefs can be meaningful sources of support, but are not medical explanations or substitutes for trauma-informed professional care.</p>
 </section>
 
 <!-- TESTIMONIALS -->
@@ -220,51 +261,48 @@
 <h3>DEBBIE'S PERSONAL STORY ❤️</h3>
 <p>After everything I went through, including cancer treatment, I was dealing with fatigue, brain fog, cravings, inflammation and weight gain. Since I began making changes to my daily routine, including the Feel Great System, I've lost over 30 pounds and noticed better energy, clearer thinking and fewer cravings.</p>
 <p>That's my personal experience, and it's why I'm passionate about metabolic health.</p>
-<small>— Debbie. </small>
+<small>— Debbie</small>
 </article>
 
 <div class="video-box">
-<h3>🆘 Give me 5 minutes! ⏱️</h3>
-<p>It could change the way you think about your health.</p>
+<h3>Give me 5 minutes!</h3>
 <p>Learn about insulin resistance, metabolic health, BALANCE, UNIMATE and the Feel Great System.</p>
-<p><strong>Five minutes well spent.</strong></p>
-<p>Video coming soon!</p>
+<p><strong>Video coming soon!</strong></p>
 </div>
-<p class="disclaimer">Additional genuine testimonials can be added here with permission. Personal stories are not proof of treatment effectiveness.</p>
+<p class="disclaimer">Personal stories are individual experiences and are not proof of treatment effectiveness.</p>
 </section>
 
-<!-- DAILY GUIDE -->
-<section class="section daily" id="daily-guide">
-<p class="eyebrow">YOUR DAILY WELLNESS GUIDE</p>
-<h2>How to use the <span>Feel Great System.</span></h2>
+<!-- TESTIMONIAL UPLOAD -->
+<section class="section upload-section" id="share-story">
+<p class="eyebrow">THE TREE OF LIFE • SHARE YOUR JOURNEY</p>
+<h2>Your story could <span>encourage someone.</span></h2>
+<p class="intro">Share a video about your personal wellness journey. You choose whether your story may be considered for publication.</p>
 
-<div class="guide-grid">
-<article>
-<h3>🌅 Morning</h3>
-<p>Follow the UNIMATE product label. Be mindful of caffeine and hydration.</p>
-</article>
-<article>
-<h3>🥗 Meals</h3>
-<p>Build balanced meals with fiber-rich foods, protein, healthy fats and vegetables.</p>
-</article>
-<article>
-<h3>☀️ Afternoon</h3>
-<p>Follow the official serving directions. Do not exceed recommended use.</p>
-</article>
-<article>
-<h3>💜 Consistency</h3>
-<p>Focus on sustainable nutrition, movement, sleep and stress support.</p>
-</article>
-</div>
+<form id="testimonial-form" class="upload-card">
+<label for="testimonial-name">Your name</label>
+<input id="testimonial-name" type="text" required placeholder="Your name">
 
-<div class="safety">
-<strong>Important:</strong> Extended fasting and very restrictive carbohydrate targets are not appropriate for everyone. People with diabetes, people taking glucose-lowering medication, pregnant or breastfeeding people, and those with certain medical conditions should seek medical guidance before fasting or making major dietary changes.
-</div>
+<label for="testimonial-email">Email address</label>
+<input id="testimonial-email" type="email" required placeholder="Your email">
+
+<label for="testimonial-video">Choose a video</label>
+<input id="testimonial-video" type="file" accept="video/*" required>
+<p id="file-name" class="file-name">No video selected.</p>
+
+<label class="consent">
+<input type="checkbox" id="testimonial-consent" required>
+I confirm that I own this video or have permission to share it, and I agree to be contacted about it.
+</label>
+
+<button class="button" type="submit">Prepare my submission →</button>
+<p id="upload-status" aria-live="polite"></p>
+<p class="disclaimer">This demo does not upload or store video files. A secure upload service, privacy notice and review process must be connected before accepting submissions. Any referral or ambassador opportunity should clearly disclose its compensation terms and that earnings are not guaranteed.</p>
+</form>
 </section>
 
 <!-- FAITH -->
 <section class="section faith" id="faith">
-<img src="assets/rooted-in-christ-tree.webp.jpeg" alt="Rooted in Christ artwork">
+<img src="assets/rooted-in-christ-tree.webp" alt="Rooted in Christ artwork">
 <div>
 <p class="eyebrow">ROOTED IN CHRIST</p>
 <h2>Grounded in truth.<br><span>Bearing good fruit.</span></h2>
@@ -274,24 +312,14 @@
 </div>
 </section>
 
-<!-- BOOK -->
-<section class="section book" id="book">
-<p class="eyebrow">READ • REFLECT • DISCUSS</p>
-<h2><span>The Great Deception</span></h2>
-<p>A reading corner for thoughtful discussion inspired by the book.</p>
-<blockquote>
-"[Insert the approved quotation from The Great Deception here.]"
-</blockquote>
-<small>Confirm the author, edition and quotation permissions before publishing.</small>
-</section>
-
 <!-- COMMUNITY -->
 <section class="section community" id="community">
 <p class="eyebrow">GROW TOGETHER</p>
 <h2>Rooted in community.</h2>
-<img src="assets/rooted-community-banner.webp.jpeg" alt="Rooted in Metabolic Health and Freedom community">
+<img src="assets/rooted-community-banner.webp" alt="Rooted in Health community">
 <p>Join the Rooted in Metabolic Health & Freedom community.</p>
-<a href="https://www.facebook.com/" target="_blank" class="button">Find the Facebook Group ↗</a>
+<a href="https://www.facebook.com/" target="_blank" rel="noopener" class="button">Find the Facebook Group ↗</a>
+<p class="disclaimer">If you participate in a referral or ambassador program, review its official terms, costs and compensation disclosures.</p>
 </section>
 
 <!-- CONTACT -->
@@ -305,7 +333,7 @@
 <input type="email" id="email" placeholder="Your email" required>
 <textarea id="message" placeholder="How can Debbie help?" required></textarea>
 <button class="button" type="submit">Prepare email ↗</button>
-<p id="form-status"></p>
+<p id="form-status" aria-live="polite"></p>
 </form>
 </section>
 </main>
@@ -314,9 +342,7 @@
 <h3>🌳 ROOTED IN HEALTH</h3>
 <p>Rooted in purpose. Growing with intention.</p>
 <p>© <span id="year"></span> Rooted in Health</p>
-
+<small>Educational information only. Not medical advice. Product experiences vary. No income or health outcomes are guaranteed.</small>
 </footer>
-
 </body>
 </html>
-
